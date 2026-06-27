@@ -1,6 +1,6 @@
 ## Hello, my name is Pedro! 👋
 
-- 🔭 I’m currently working on Multti.
+- 🔭 I’m currently working on Stelar.
 - 🌱 I’m currently learning system design and architecture
 - 🤔 I’m looking for help with understanding how to build large and scalable systems
 - 💬 Ask me about full stack development things
